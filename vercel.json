@@ -1,7 +1,17 @@
 {
   "functions": {
-    "*.php": {
+    "api/*.php": {
       "runtime": "vercel-php@0.7.1"
     }
-  }
+  },
+  "routes": [
+    { "src": "/", "dest": "/api/index.php" },
+    { "src": "/index.php", "dest": "/api/index.php" },
+    { "src": "/about.php", "dest": "/api/about.php" },
+    { "src": "/resume.php", "dest": "/api/resume.php" },
+    { "src": "/portfolio.php", "dest": "/api/portfolio.php" },
+    { "src": "/contact.php", "dest": "/api/contact.php" },
+    { "src": "/portfolio-details.php", "dest": "/api/portfolio-details.php" },
+    { "src": "/service-details.php", "dest": "/api/service-details.php" }
+  ]
 }

@@ -31,7 +31,7 @@
 
 <body class="about-page">
 
-  <?php include 'assets/includes/header.php'; ?>
+  <?php include __DIR__ . '/../assets/includes/header.php'; ?>
 
   <main class="main">
 
@@ -184,7 +184,7 @@
 
   </main>
 
-  <?php include 'assets/includes/footer.php'; ?>
+  <?php include __DIR__ . '/../assets/includes/footer.php'; ?>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

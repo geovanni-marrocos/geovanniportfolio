@@ -1,4 +1,4 @@
-<?php $current = basename($_SERVER['PHP_SELF']); ?>
+<?php $current = basename(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)); ?>
 <script>
 (function(){
   var t = localStorage.getItem('theme') || 'dark';
