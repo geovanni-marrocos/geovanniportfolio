@@ -57,19 +57,25 @@
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-backend">
               <div class="portfolio-card">
-                <div class="portfolio-img">
-                  <img src="assets/img/portfolio/portfolio-1.webp" alt="Projeto 1" class="img-fluid">
+                <div class="portfolio-img portfolio-slider">
+                  <div class="portfolio-slides">
+                    <img src="assets/img/portfolio/faturawatt/faturawatt-1.PNG" alt="Faturawatt 1" class="img-fluid slide-img active">
+                    <img src="assets/img/portfolio/faturawatt/faturawatt-2.PNG" alt="Faturawatt 2" class="img-fluid slide-img">
+                    <img src="assets/img/portfolio/faturawatt/faturawatt-3.PNG" alt="Faturawatt 3" class="img-fluid slide-img">
+                  </div>
                   <div class="portfolio-overlay">
-                    <a href="assets/img/portfolio/portfolio-1.webp" class="glightbox portfolio-lightbox"><i class="bi bi-plus"></i></a>
-                    <a href="#" class="portfolio-details-link"><i class="bi bi-link"></i></a>
+                    <a href="#" class="portfolio-lightbox-btn"><i class="bi bi-plus"></i></a>
+                    <a href="https://faturawatt.vercel.app/" target="_blank" class="portfolio-details-link"><i class="bi bi-link"></i></a>
                   </div>
                 </div>
                 <div class="portfolio-info">
-                  <h4>Adicione seu projeto aqui</h4>
+                  <h4>Faturawatt</h4>
                   <p>Desenvolvimento Back-end</p>
+                  <p class="portfolio-description">Calculadora online gratuita de conta de luz para o mercado brasileiro. Converte kWh em reais e simula cenários de consumo para identificar oportunidades de economia.</p>
                   <div class="portfolio-tags">
                     <span>PHP</span>
-                    <span>Laravel</span>
+                    <span>JavaScript</span>
+                    <span>Tailwind CSS</span>
                   </div>
                 </div>
               </div>

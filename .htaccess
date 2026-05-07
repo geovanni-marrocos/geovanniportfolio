@@ -1,1 +1,18 @@
 AddType application/x-httpd-php .html
+
+RewriteEngine On
+RewriteBase /my-folio/
+
+# Não redireciona assets reais
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Mapeia páginas para api/ (igual ao Vercel)
+RewriteRule ^index\.php$ api/index.php [L]
+RewriteRule ^about\.php$ api/about.php [L]
+RewriteRule ^resume\.php$ api/resume.php [L]
+RewriteRule ^portfolio\.php$ api/portfolio.php [L]
+RewriteRule ^contact\.php$ api/contact.php [L]
+RewriteRule ^portfolio-details\.php$ api/portfolio-details.php [L]
+RewriteRule ^service-details\.php$ api/service-details.php [L]
+RewriteRule ^$ api/index.php [L]
